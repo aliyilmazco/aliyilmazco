@@ -24,7 +24,7 @@ I'm Ali, a software engineer at XON. I build backend APIs and AI features there 
 
 TypeScript, Python, Go, PHP, Swift, Dart · Node.js, FastAPI, React, Next.js, Flutter · PostgreSQL, Redis, Docker
 
-[aliyilmaz.co](https://www.aliyilmaz.co/) · [LinkedIn](https://www.linkedin.com/in/aliyilmazco/) · [X](https://x.com/aliyilmazco)
+[aliyilmaz.co](https://www.aliyilmaz.co/) · [LinkedIn](https://www.linkedin.com/in/aliyilmazco/) · [X](https://x.com/aliyilmazco) · [Claude profile](https://claude.ai/u/aliyilmazco)
 
 <details>
 <summary>ASCII portrait</summary>
