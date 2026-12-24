@@ -6,6 +6,7 @@ I'm Ali, a software engineer at XON. I build backend APIs and AI features there 
 - [ClaudeMeter](https://github.com/puq-ai/claude-meter), a macOS menu bar app that shows Claude usage limits. 1,400+ downloads.
 - [SQLens](https://github.com/aliyilmazco/sqlens), a VS Code extension that flags SQL injection and performance risks in PHP code. 4,900+ installs.
 - [AsciiLoom](https://github.com/aliyilmazco/asciiloom), a [web studio](https://asciiloom.aliyilmaz.co) and CLI that turns images into ASCII art for READMEs.
+- [mosavid](https://github.com/aliyilmazco/mosavid), a Python CLI that turns photos into photomosaics and animated mosaic videos.
 - [WideSnap](https://chromewebstore.google.com/detail/widesnap/onicbgkgciahihhpfajilabieiemfnea), a Chrome extension that captures and annotates full web pages.
 - [GeoIP Service](https://ip.aliyilmaz.co), a web app that shows the location, network and risk signals of an IP address.
 
@@ -24,7 +25,7 @@ I'm Ali, a software engineer at XON. I build backend APIs and AI features there 
 
 TypeScript, Python, Go, PHP, Swift, Dart · Node.js, FastAPI, React, Next.js, Flutter · PostgreSQL, Redis, Docker
 
-[aliyilmaz.co](https://www.aliyilmaz.co/) · [LinkedIn](https://www.linkedin.com/in/aliyilmazco/) · [X](https://x.com/aliyilmazco) · [Claude profile](https://claude.ai/u/aliyilmazco)
+[aliyilmaz.co](https://www.aliyilmaz.co/) · [LinkedIn](https://www.linkedin.com/in/aliyilmazco/) · [X](https://x.com/aliyilmazco) · [ORCID](https://orcid.org/0009-0001-1183-871X) · [npm](https://www.npmjs.com/~aliyilmazco) · [PyPI](https://pypi.org/user/aliyilmaz.co/) · [Claude profile](https://claude.ai/u/aliyilmazco)
 
 <details>
 <summary>ASCII portrait</summary>
