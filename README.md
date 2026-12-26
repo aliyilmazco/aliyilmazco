@@ -13,7 +13,7 @@ I'm Ali, a software engineer at XON. I build backend APIs and AI features there 
 ### Research
 
 - [Where the Tokens Go](https://arxiv.org/abs/2612.11850), a paper with Hakan Torun on token costs in puq code, XON's coding agent. arXiv, December 2026.
-- [5G slot patterns under uplink-heavy AI traffic](https://github.com/aliyilmazco/tdd-ai-uplink-5g-lena), an ns-3 simulation study with Yunus Özen. Published at ForisConf, December 2026.
+- [5G slot patterns under uplink-heavy AI traffic](https://github.com/aliyilmazco/tdd-ai-uplink-5g-lena), an ns-3 simulation study with Yunus Özen. Published at ForisConf, December 2026 ([paper](https://doi.org/10.5281/zenodo.25657053)).
 
 ### Writing (Turkish)
 
